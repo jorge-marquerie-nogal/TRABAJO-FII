@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contacta con SecurEthic para consultar servicios de seguridad.">
+    <meta name="theme-color" content="#07111f">
+    <title>Contacto | SecurEthic</title>
+    <link rel="stylesheet" href="../css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="../index.html" aria-label="SecurEthic, inicio"><span class="brand__mark" aria-hidden="true">S</span><span>Secur<span class="brand__accent">Ethic</span></span></a>
+        <nav class="primary-nav" aria-label="Navegacion principal">
+          <a href="product.html">Servicios</a><a href="team.html">Equipo</a><a href="partners.html">Colaboradores</a><a href="contact.html" aria-current="page">Contacto</a>
+        </nav>
+        <a class="button" href="contact.html">Contactar</a>
+      </div>
+    </header>
+    <main>
+      <nav class="secondary-nav" aria-label="Navegacion secundaria">
+        <ul class="container secondary-nav__list">
+          <li><a href="product.html">Producto</a></li><li><a href="team.html">Equipo</a></li><li><a href="integrante1.html">Integrantes</a></li><li><a href="partners.html">Colaboradores</a></li><li><a href="contact.html" aria-current="page">Contacto</a></li><li><a href="legal.html">Aviso legal</a></li>
+        </ul>
+      </nav>
+      <div class="container page-main">
+        <header class="page-intro">
+          <p class="eyebrow">Hablemos</p>
+          <h1>Cuéntanos que necesitas proteger</h1>
+          <p>Comparte solo la informacion necesaria para que podamos entender tu consulta. No incluyas contrasenas, secretos, datos sensibles ni detalles de vulnerabilidades en este formulario.</p>
+        </header>
+        <section class="content-section" aria-labelledby="contact-form-heading">
+          <h2 id="contact-form-heading">Formulario de contacto</h2>
+          <form class="content-card form-grid" action="#" method="post">
+            <div class="form-field">
+              <label for="name">Nombre</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Correo profesional</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="company">Organizacion <span>(opcional)</span></label>
+              <input id="company" name="company" type="text" autocomplete="organization">
+            </div>
+            <div class="form-field">
+              <label for="service">Motivo de contacto</label>
+              <select id="service" name="service" required>
+                <option value="">Selecciona una opcion</option>
+                <option value="audit">Auditoria de seguridad</option>
+                <option value="pentest">Pentesting autorizado</option>
+                <option value="devsecops">DevSecOps</option>
+                <option value="other">Otro</option>
+              </select>
+            </div>
+            <div class="form-field form-field--full">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" maxlength="2000" required></textarea>
+            </div>
+            <div class="form-field form-field--full">
+              <label class="checkbox-field" for="privacy-consent">
+                <input id="privacy-consent" name="privacy-consent" type="checkbox" required>
+                <span>He leido la <a class="inline-link" href="legal.html#privacidad">informacion de privacidad</a> y consiento el tratamiento de mis datos para gestionar esta consulta.</span>
+              </label>
+            </div>
+            <div class="form-field form-field--full">
+              <button class="button" type="submit" disabled>Enviar consulta (pendiente de activar)</button>
+            </div>
+          </form>
+          <p class="notice">Formulario de maqueta: no envia ni almacena datos. Antes de habilitarlo, conecta un servicio de envio seguro, define la base legal y el periodo de conservacion, y actualiza la informacion de privacidad.</p>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <a class="brand" href="../index.html"><span class="brand__mark" aria-hidden="true">S</span><span>Secur<span class="brand__accent">Ethic</span></span></a>
+        <p>© 2026 SecurEthic. Ciberseguridad con responsabilidad.</p>
+        <nav class="footer-nav" aria-label="Navegacion del pie de pagina"><a href="product.html">Servicios</a><a href="legal.html">Privacidad y aviso legal</a></nav>
+      </div>
+    </footer>
+  </body>
+</html>
