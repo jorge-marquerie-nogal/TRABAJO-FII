@@ -71,11 +71,19 @@ svg {
 }
 
 .site-header__inner {
-  display: flex;
+  display: grid;
   min-height: 5rem;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
   gap: 2rem;
+}
+
+.site-header__inner > .brand {
+  justify-self: start;
+}
+
+.site-header__inner > .button {
+  justify-self: end;
 }
 
 .brand {
@@ -112,6 +120,10 @@ svg {
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.primary-nav {
+  justify-content: center;
 }
 
 .primary-nav a,
@@ -638,6 +650,7 @@ svg {
 
 @media (max-width: 800px) {
   .site-header__inner {
+    display: flex;
     flex-wrap: wrap;
     gap: 0.75rem 1.5rem;
     padding-block: 1rem;
