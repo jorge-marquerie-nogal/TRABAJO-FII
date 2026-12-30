@@ -126,7 +126,7 @@ El modelo es B2B, mediante contratación de servicios bajo presupuesto conforme 
 
 ### Coordinación y aportaciones
 
-El CPO contribuye a traducir necesidades en requisitos, definir la oferta y priorizar el roadmap. Su trabajo requiere coordinación con el CEO (estrategia), CTO (viabilidad y seguridad), CMO (comunicación) y UX/UI Lead (usabilidad). El perfil CPO utiliza datos autorizados del estudiante; queda pendiente una fotografía real.
+El CPO contribuye a traducir necesidades en requisitos, definir la oferta y priorizar el roadmap. Su trabajo requiere coordinación con el CEO (estrategia), CTO (viabilidad y seguridad), CMO (comunicación) y UX/UI Lead (usabilidad). El perfil CPO utiliza datos autorizados del estudiante e incorpora su fotografía real en `assets/images/integrante3.jpg`.
 
 ### Decisiones técnicas y comprobaciones realizadas
 
