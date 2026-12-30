@@ -62,6 +62,43 @@
           </ul>
         </section>
 
+        <section class="content-section" aria-labelledby="clientes-heading">
+          <h2 id="clientes-heading">¿A quién nos dirigimos?</h2>
+          <div class="content-grid">
+            <article class="content-card">
+              <h3>Pymes con presencia digital</h3>
+              <p>Empresas con una web, tienda en línea o aplicación propia que necesitan identificar sus riesgos y decidir qué corregir primero, sin un equipo interno dedicado a seguridad.</p>
+            </article>
+            <article class="content-card">
+              <h3>Equipos de desarrollo</h3>
+              <p>Organizaciones que necesitan incorporar revisiones de seguridad al desarrollo y validar los cambios antes de publicar una nueva versión de sus aplicaciones.</p>
+            </article>
+            <article class="content-card">
+              <h3>Responsables de tecnología</h3>
+              <p>Equipos que gestionan infraestructura y servicios autorizados y requieren una visión priorizada de los riesgos para planificar medidas de protección.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section" aria-labelledby="entregables-heading">
+          <h2 id="entregables-heading">¿Qué recibe el cliente?</h2>
+          <div class="content-grid">
+            <article class="content-card">
+              <h3>Informe ejecutivo</h3>
+              <p>Una síntesis comprensible del alcance, los riesgos detectados y su posible impacto sobre el negocio.</p>
+            </article>
+            <article class="content-card">
+              <h3>Plan de corrección priorizado</h3>
+              <p>Hallazgos documentados de forma responsable, ordenados por relevancia y acompañados de recomendaciones para los equipos técnicos.</p>
+            </article>
+            <article class="content-card">
+              <h3>Seguimiento de resultados</h3>
+              <p>Orientación sobre los siguientes pasos. La reunión de resultados y la verificación posterior se incluyen según la modalidad y el alcance acordados.</p>
+            </article>
+          </div>
+          <p>La evaluación se limita a sistemas expresamente autorizados. No garantiza la ausencia de vulnerabilidades ni sustituye una estrategia continua de seguridad.</p>
+        </section>
+
         <section class="content-section">
           <h2>Planes orientativos</h2>
           <p>Precios de referencia para presupuestar; el alcance definitivo se confirma tras una reunion de descubrimiento.</p>
@@ -77,6 +114,29 @@
           </div>
           <p><a class="button" href="contact.html">Solicitar una propuesta</a></p>
         </section>
+        <section class="content-section" aria-labelledby="selector-heading">
+          <h2 id="selector-heading">Encuentra el plan adecuado</h2>
+          <p>Selecciona el alcance aproximado de tu evaluación para recibir una orientación. Los precios corresponden a un proyecto académico ficticio; no se realiza ninguna contratación.</p>
+          <div id="selector-plan" hidden>
+            <div class="content-card form-grid">
+            <div class="form-field form-field--full">
+              <label for="alcance-plan">¿Qué necesitas evaluar?</label>
+              <select id="alcance-plan">
+                <option value="">Selecciona el alcance</option>
+                <option value="esencial">Una aplicación web</option>
+                <option value="profesional">Una aplicación web y su API</option>
+                <option value="medida">Varios activos, infraestructura o requisitos especiales</option>
+              </select>
+            </div>
+            <div class="form-field form-field--full">
+              <p id="resultado-plan" role="status" aria-live="polite">Selecciona una opción para ver el plan orientativo.</p>
+              <a class="button button--outline" href="contact.html">Solicitar información</a>
+            </div>
+            </div>
+          </div>
+          <noscript><p>Consulta la tabla de planes orientativos: el selector requiere JavaScript.</p></noscript>
+        </section>
+
       </div>
     </main>
     <footer class="site-footer">
@@ -86,5 +146,6 @@
         <nav class="footer-nav" aria-label="Navegacion del pie de pagina"><a href="contact.html">Contacto</a><a href="legal.html">Privacidad y aviso legal</a></nav>
       </div>
     </footer>
+    <script src="../js/producto.js" defer></script>
   </body>
 </html>
